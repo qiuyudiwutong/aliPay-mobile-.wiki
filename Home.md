@@ -1,8 +1,8 @@
 <h3>日常开发总结</h3>
 
 <ul>
-<li><a href="node">node 相关</a></li>
-<li><a href="#Compatibility">兼容性问题</a></li>
+<li>node 相</li>
+<li>兼容性问题</li>
 </ul>
 <h4 id="node"> node 相关 </h4>
 windows环境 : 
