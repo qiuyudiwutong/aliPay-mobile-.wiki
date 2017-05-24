@@ -4,9 +4,13 @@ windows 可以下载nodejs安装包   如果已经安装  会有提示删除 修
 ### 手动删除残留
 
 进入 /usr/local/lib 删除所有 node 和 node_modules文件夹
+
 进入 /usr/local/include 删除所有 node 和  node_modules 文件夹
+
 检查 ~ 文件夹里面的"local"   "lib"  "include"  文件夹，然后删除里面的所有  "node" 和  "node_modules" 文件夹
+
 可以使用以下命令查找
+
 <code>
 find ~/ -name node  
 find ~/ -name node_modules 
