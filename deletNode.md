@@ -13,7 +13,6 @@ windows 可以下载nodejs安装包   如果已经安装  会有提示删除 修
 
 <code>
 find ~/ -name node 
- 
 find ~/ -name node_modules 
 </code>
 
