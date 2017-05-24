@@ -8,10 +8,13 @@
 <h4>nvm命令</h4>
  
 安装指定版本的nodejs 
+
 <code>nvm install 6.10.3</code>
 
 使用指定版本的nodejs
+
 <code>nvm use 6.10.3</code>
 
-查看当前使用的nodejs版本    
+查看当前使用的nodejs版本
+
 <code>node -v</code>
