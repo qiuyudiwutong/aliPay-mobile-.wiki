@@ -11,10 +11,8 @@ windows 可以下载nodejs安装包   如果已经安装  会有提示删除 修
 
 可以使用以下命令查找
 
-<code>
-find ~/ -name node   
+<code>find ~/ -name node </code>  
     
-find ~/ -name node_modules 
-</code>
+<code>find ~/ -name node_modules </code>
 
 ###  记得删除之前的环境变量   重新安装的时候会再次自动添加
