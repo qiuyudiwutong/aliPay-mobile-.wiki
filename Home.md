@@ -23,8 +23,10 @@ $ npm install cnpm -g --registry=https://registry.npm.taobao.org<br/>
 $ cnpm install node-sass --registry=https://registry.npm.taobao.org
 </code>
 
+
 5. <a href="nvm">nvm</a> 可以控制使用的nodejs版本
 
+6. <a href="deletNode">nodejs清除方法</a>  关键时候可以从头来过
 
 
 <h4 id="Compatibility"> 兼容性问题 </h4>
