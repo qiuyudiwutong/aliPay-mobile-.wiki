@@ -29,6 +29,7 @@ $ cnpm install node-sass --registry=https://registry.npm.taobao.org
 
 6. <a href="deletNode">nodejs清除方法</a>  关键时候可以从头来过
 
+7. 出现加载模块不正常的时候  例如   没有找到 bin/npm-cli   可以检查下是不是node版本有更新   
 
 <h4 id="Compatibility"> 兼容性问题 </h4>
 <em>支付宝环境 （android 测试机  moto x（第二代）  android版本5.1  ios9-3-2）</em>  
