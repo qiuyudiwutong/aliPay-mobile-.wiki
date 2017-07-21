@@ -21,7 +21,8 @@ windows环境 :
 需安装淘宝镜像 <em>（建议安装node的时候就安上）</em>，然后使用cnpm安装node-sass
 
 <code>
-$ npm install cnpm -g --registry=https://registry.npm.taobao.org<br/>
+$ npm install cnpm -g --registry=https://registry.npm.taobao.org
+
 $ cnpm install node-sass --registry=https://registry.npm.taobao.org
 </code>
 
