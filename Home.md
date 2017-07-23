@@ -3,7 +3,7 @@
 <ul>
 <li><a href="git">git 相关</a></li>
 <li><a href="node">node 相关</a></li>
-<li><a href="compatible">兼容性问题</a>li>
+<li><a href="compatible">兼容性问题</a></li>
 <li><a href="back">监听并阻止页面返回</a></li>
 </ul>
 
