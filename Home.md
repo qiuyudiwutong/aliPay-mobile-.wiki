@@ -2,7 +2,7 @@
 
 <ul>
 <li><a href="git">git 相关</a></li>
-<li>node 相关</li>
+<li><a href="node">node 相关</a></li>
 <li>兼容性问题</li>
 <li><a href="back">监听并阻止页面返回</a></li>
 </ul>
@@ -33,7 +33,14 @@ $ cnpm install node-sass --registry=https://registry.npm.taobao.org
 
 6. <a href="deletNode">nodejs清除方法</a>  关键时候可以从头来过
 
-7. 出现加载模块不正常的时候  例如   没有找到 bin/npm-cli   可以检查下是不是node版本有更新   
+7. 出现加载模块不正常的时候  例如   没有找到 bin/npm-cli   可以检查下是不是node版本有更新  
+
+8.mac 下更新node方法：升级nodejs是有两种方法： 
+第一种是升级到最新版本
+<code>sudo n latest</code>
+
+第二种是升级到稳定版本
+<code>sudo n stable </code>
 
 <h4 id="Compatibility"> 兼容性问题 </h4>
 <em>支付宝环境 （android 测试机  moto x（第二代）  android版本5.1  ios9-3-2）</em>  
