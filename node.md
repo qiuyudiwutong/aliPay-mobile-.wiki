@@ -16,6 +16,7 @@ windows环境 :
 $ npm install cnpm -g --registry=https://registry.npm.taobao.org
 </code>
 
+
 <code>
 $ cnpm install node-sass --registry=https://registry.npm.taobao.org
 </code>
