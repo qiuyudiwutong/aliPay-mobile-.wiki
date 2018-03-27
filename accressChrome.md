@@ -5,7 +5,8 @@ Mac：
   - open -a /Applications/Google\ Chrome.app --args --disable-web-security --user-data-dir
 - Safari
   - open -a '/Applications/Safari.app' --args --disable-web-security
-- Window：
+
+Window：
   - chrome.exe --disable-web-security
 - PS：Mac-->Chrome如果命令行不成功可以安装一个插件Allow-Control-Allow-Origin
 
